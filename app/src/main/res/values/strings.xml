@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Ладушки: Биология</string>
+    <string name="sticker_download_max">СКАЧАЙ МАКС</string>
+    <string name="sticker_learn_acids">УЧИ КИСЛОТЫ</string>
+    <string name="btn_play">ИГРАТЬ</string>
+    <string name="btn_play_again">ЕЩЁ РАЗ</string>
+    <string name="btn_resume">ПРОДОЛЖИТЬ</string>
+    <string name="btn_restart">ЗАНОВО</string>
+    <string name="btn_skip_boost">БЕЗ БУСТА, ГО ДАЛЬШЕ</string>
+    <string name="cd_teacher_photo">Учитель биологии на тетрадке</string>
+    <string name="cd_sound_on">Выключить звук</string>
+    <string name="cd_sound_off">Включить звук</string>
+    <string name="cd_pause">Пауза</string>
+    <string name="cd_left_palm">Левая ладошка</string>
+    <string name="cd_right_palm">Правая ладошка</string>
+    <string name="cd_life_heart">Жизнь</string>
+</resources>

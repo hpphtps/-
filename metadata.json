@@ -1,0 +1,6 @@
+{
+  "name": "Ладушки: Биология",
+  "description": "Рофловая ритм-аркада Ладушки с учителем биологии на тетрадке, прыгающей спирогирой, сине-фиолетовым неоном, стикерами и бустами за вопросы 9 класса",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

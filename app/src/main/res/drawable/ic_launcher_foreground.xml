@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle neon cyan clap aura ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23 A31,31 0 1,1 53.9,23 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#8038BDF8" />
+    <!-- Clap burst rays at top -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M52.5,24 L55.5,24 L54.8,33 L53.2,33 Z" />
+    <path
+        android:fillColor="#FFC084FC"
+        android:pathData="M39,28 L42,26.5 L46,34 L43.5,35.2 Z" />
+    <path
+        android:fillColor="#FFC084FC"
+        android:pathData="M69,28 L66,26.5 L62,34 L64.5,35.2 Z" />
+    <!-- Left clapping palm silhouette -->
+    <path
+        android:fillColor="#FFF5F3FF"
+        android:pathData="M31,56 C29,51 31,45 35,43 L44,39 C46,38 48.5,39.5 49,41.5 L53,55 C54,59 52,65 47,68 L41,70 C36,71 32,68 31,63 Z" />
+    <!-- Right clapping palm silhouette -->
+    <path
+        android:fillColor="#FFE0E7FF"
+        android:pathData="M77,56 C79,51 77,45 73,43 L64,39 C62,38 59.5,39.5 59,41.5 L55,55 C54,59 56,65 61,68 L67,70 C72,71 76,68 77,63 Z" />
+    <!-- Bioluminescent Spirogyra pill jumping below palms -->
+    <path
+        android:fillColor="#FF10B981"
+        android:pathData="M36,74 L72,74 C76,74 79,77 79,80.5 C79,84 76,87 72,87 L36,87 C32,87 29,84 29,80.5 C29,77 32,74 36,74 Z" />
+    <!-- Spiral chloroplast ribbon inside Spirogyra -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,80.5 Q40,75.5 46,80.5 T58,80.5 T70,80.5"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFA7F3D0"
+        android:strokeLineCap="round" />
+</vector>
